@@ -1,0 +1,14 @@
+[package]
+name = "textinimage_canvas"
+version = "0.1.0"
+edition = "2021"
+description = "Client-side HTML5 Canvas typography math: 4K offscreen scaling, curved circle-text arc geometry, speech-bubble layout, and DSEG7 date stamp formatting."
+license = "MIT"
+homepage = "https://textinimage.com/"
+documentation = "https://textinimage.com/"
+repository = "https://github.com/ethanbrooks5827/textinimage-canvas"
+readme = "README.md"
+keywords = ["html5canvas", "typography", "captiongenerator", "speechbubble"]
+
+[lib]
+path = "src/lib.rs"

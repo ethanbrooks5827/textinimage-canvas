@@ -1,0 +1,39 @@
+{
+  "name": "textinimage-canvas",
+  "version": "0.1.0",
+  "description": "Client-side HTML5 Canvas typography math: 4K offscreen scaling, curved circle-text arc geometry, speech-bubble layout, and DSEG7 date stamp formatting.",
+  "type": "module",
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/index.test.mjs"
+  },
+  "keywords": [
+    "html5-canvas",
+    "typography",
+    "caption-generator",
+    "speech-bubble",
+    "circle-text"
+  ],
+  "author": "Ethan Brooks <ethanbrooks5827@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://textinimage.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ethanbrooks5827/textinimage-canvas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ethanbrooks5827/textinimage-canvas/issues"
+  }
+}

@@ -1,0 +1,6 @@
+preset_id,ratio_or_scale,guidance,reference_url
+"caption-top-strip","4:5","add white header strip above photo with centered bold sans-serif caption","https://textinimage.com/add-caption-to-photo"
+"speech-bubble","1:1","rounded comic dialogue bubble with dynamic tail anchor toward subject","https://textinimage.com/speech-bubble-generator"
+"dseg7-datestamp","3:2","retro 90s digital camera orange 7-segment date stamp in bottom-right safe zone","https://textinimage.com/add-date-stamp-to-photo"
+"circle-badge","1:1","polar arc glyph placement around outer radius with balanced kerning","https://textinimage.com/circle-text-generator"
+"quote-overlay","4:5","high-contrast quote typography with round-join outline and soft drop shadow","https://textinimage.com/ai-text-effects"
